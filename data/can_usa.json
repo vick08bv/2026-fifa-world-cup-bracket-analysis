@@ -1,0 +1,162 @@
+{
+  "1B-1D": {
+    "1_final": 495,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 0,
+    "all_eliminated": 0
+  },
+  "1B-2D": {
+    "1_final": 0,
+    "2_final": 0,
+    "4_final": 495,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 0,
+    "all_eliminated": 0
+  },
+  "1B-3D": {
+    "1_final": 311,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 19,
+    "16_final": 0,
+    "team_1_qualified": 165,
+    "team_2_qualified": 0,
+    "all_eliminated": 0
+  },
+  "1B-4D": {
+    "1_final": 0,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 495,
+    "team_2_qualified": 0,
+    "all_eliminated": 0
+  },
+  "2B-1D": {
+    "1_final": 0,
+    "2_final": 495,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 0,
+    "all_eliminated": 0
+  },
+  "2B-2D": {
+    "1_final": 495,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 0,
+    "all_eliminated": 0
+  },
+  "2B-3D": {
+    "1_final": 19,
+    "2_final": 0,
+    "4_final": 311,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 165,
+    "team_2_qualified": 0,
+    "all_eliminated": 0
+  },
+  "2B-4D": {
+    "1_final": 0,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 495,
+    "team_2_qualified": 0,
+    "all_eliminated": 0
+  },
+  "3B-1D": {
+    "1_final": 0,
+    "2_final": 1,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 329,
+    "team_1_qualified": 0,
+    "team_2_qualified": 165,
+    "all_eliminated": 0
+  },
+  "3B-2D": {
+    "1_final": 330,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 165,
+    "all_eliminated": 0
+  },
+  "3B-3D": {
+    "1_final": 12,
+    "2_final": 198,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 120,
+    "team_2_qualified": 120,
+    "all_eliminated": 45
+  },
+  "3B-4D": {
+    "1_final": 0,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 330,
+    "team_2_qualified": 0,
+    "all_eliminated": 165
+  },
+  "4B-1D": {
+    "1_final": 0,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 495,
+    "all_eliminated": 0
+  },
+  "4B-2D": {
+    "1_final": 0,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 495,
+    "all_eliminated": 0
+  },
+  "4B-3D": {
+    "1_final": 0,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 330,
+    "all_eliminated": 165
+  },
+  "4B-4D": {
+    "1_final": 0,
+    "2_final": 0,
+    "4_final": 0,
+    "8_final": 0,
+    "16_final": 0,
+    "team_1_qualified": 0,
+    "team_2_qualified": 0,
+    "all_eliminated": 495
+  }
+}
